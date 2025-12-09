@@ -1,16 +1,59 @@
-# React + Vite
+# Stride Experiment Tool
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A dynamic and interactive visualization tool designed to help users understand the mechanics of Convolutional Neural Network (CNN) operations. Specifically, it demonstrates how hyperparameters like **Stride**, **Kernel Size**, **Padding**, and **Input Size** mathematically and visually impact the output feature map.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **Interactive Controls**: Adjust Input Size, Kernel Size, Stride, and Padding in real-time.
+- **Formula Visualization**: See the exact mathematical formula used to calculate the output size:  
+  `Output Size = ⌊(Input - Kernel + 2*Padding) / Stride⌋ + 1`
+- **Dynamic Grid Visualization**:
+  - **Input Grid**: Visualizes the input feature map, identifying actual input pixels vs. padding pixels.
+  - **Output Grid**: Visualizes the resulting feature map dimensions.
+- **Scan Animation**: Watch the kernel slide across the input grid step-by-step to understand the convolution process.
+- **Interactive Receptive Field**: Hover over any pixel in the output grid to see exactly which pixels in the input grid contributed to it (the receptive field).
 
-## React Compiler
+## 🛠️ Technology Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **React**: For building the component-based UI and handling state.
+- **Vite**: For fast development and building.
+- **CSS**: Custom styling for grids, animations, and responsive layout.
 
-## Expanding the ESLint configuration
+## 📦 Installation & Usage
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. **Clone the repository**:
+   ```bash
+   git clone https://github.com/SudoAnirudh/stride_experiment_tool.git
+   cd stride_experiment_tool
+   ```
+
+2. **Install dependencies**:
+   ```bash
+   npm install
+   ```
+
+3. **Run the development server**:
+   ```bash
+   npm run dev
+   ```
+
+4. **Open your browser**:
+   Navigate to the URL shown in the terminal (usually `http://localhost:5173/`).
+
+## 🧮 How to Use
+
+1. **Adjust Parameters**: Use the sliders at the top to change:
+   - **Input Size (N)**: Size of the input image/matrix.
+   - **Kernel Size (K)**: Size of the sliding window (filter).
+   - **Stride (S)**: Step size of the kernel movement.
+   - **Padding (P)**: Zero-padding added around the border.
+2. **Observe Changes**: 
+   - Watch how the "Output Size Formula" updates instantly.
+   - See the grid sizes change effectively.
+3. **Visualize**: 
+   - Click **"Visualize Scan"** to see an animation of the convolution operation.
+   - Hover over the **Output Feature Map** cells to highlight the corresponding kernel window on the **Input Grid**.
+
+## 📝 License
+
+This project is open-source and available for educational purposes.
