@@ -1,0 +1,149 @@
+.app-container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  align-items: center;
+}
+
+.controls-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+  width: 100%;
+  max-width: 800px;
+}
+
+.control-group {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.5rem;
+  flex: 1;
+  min-width: 150px;
+}
+
+.control-group label {
+  font-weight: 600;
+  color: #9ca3af;
+  font-size: 0.9rem;
+}
+
+.visualization-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 4rem;
+  width: 100%;
+  margin-top: 2rem;
+}
+
+.grid-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.grid-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #e2e8f0;
+}
+
+.grid-subtitle {
+  font-size: 0.9rem;
+  color: #94a3b8;
+}
+
+.grid {
+  display: grid;
+  gap: 2px;
+  background-color: #333;
+  padding: 4px;
+  border-radius: 4px;
+  /* Grid template columns will be set inline */
+}
+
+.cell {
+  width: 40px;
+  height: 40px;
+  background-color: #1e293b;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 2px;
+  font-size: 0.8rem;
+  color: #64748b;
+  transition: all 0.2s ease;
+  position: relative;
+}
+
+/* Input Grid Styles */
+.cell.input {
+  background-color: #0f172a;
+  border: 1px solid #1e293b;
+}
+
+/* Kernel Overlay equivalent */
+.cell.active-kernel {
+  background-color: rgba(59, 130, 246, 0.2);
+  border-color: #3b82f6;
+  color: #3b82f6;
+  font-weight: bold;
+  box-shadow: inset 0 0 0 2px #3b82f6;
+}
+
+/* Padding Cells */
+.cell.padding {
+  background-color: #27272a;
+  /* Lighter grey for padding */
+  border: 1px dashed #444;
+  opacity: 0.5;
+}
+
+/* Output Grid Styles */
+.cell.output {
+  background-color: #1f1f1f;
+  border: 1px solid #333;
+}
+
+.cell.output.active {
+  background-color: #10b981;
+  /* Emerald Green */
+  color: white;
+  transform: scale(1.1);
+  box-shadow: 0 0 10px rgba(16, 185, 129, 0.5);
+  font-weight: bold;
+  z-index: 10;
+}
+
+.formula-display {
+  background: #1e1e1e;
+  padding: 1.5rem;
+  border-radius: 12px;
+  margin-top: 2rem;
+  border-left: 4px solid #3b82f6;
+  text-align: left;
+  max-width: 600px;
+  width: 100%;
+}
+
+.formula-display h3 {
+  margin-top: 0;
+  color: #e2e8f0;
+}
+
+.math {
+  font-family: 'Fira Code', monospace;
+  background: rgba(0, 0, 0, 0.3);
+  padding: 0.2em 0.4em;
+  border-radius: 4px;
+  color: #a78bfa;
+}
+
+.highlight {
+  color: #3b82f6;
+  font-weight: bold;
+}
